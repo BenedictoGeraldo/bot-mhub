@@ -6,7 +6,9 @@
   "main": "src/index.js",
   "scripts": {
     "start": "node src/index.js",
-    "dev": "node --watch src/index.js"
+    "dev": "node --watch src/index.js",
+    "login": "node src/login.js",
+    "remind": "node src/sendOnce.js"
   },
   "engines": {
     "node": ">=20.0.0"
