@@ -1,12 +1,8 @@
 name: Reminder Absen MagangHub
 
 on:
-  schedule:
-    # Waktu di GitHub Actions menggunakan UTC (WIB = UTC + 7, jadi kurangi 7 jam)
-    # 14:00 WIB (Senin - Jumat) -> 07:00 UTC
-    - cron: '0 7 * * 1-5'
-    # 19:30 WIB (Senin - Jumat) -> 12:30 UTC
-    - cron: '30 12 * * 1-5'
+  # Dipicu tepat waktu oleh cron-job.org melalui GitHub workflow_dispatch API
+  # (juga bisa dijalankan manual lewat tombol "Run workflow")
   workflow_dispatch:
 
 jobs:
